@@ -24,4 +24,4 @@ To install the APK, go to releases page, then click the .apk file named "thelett
 
 © 2026. All Rights Reserved.
 
-12/2/2026
+12/3/2026
